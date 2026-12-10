@@ -9,7 +9,7 @@ jobs:
   build:
     permissions:
       contents: write
-    uses: martoc/workflow-container-image/.github/workflows/default.yml@main
+      packages: write
+    uses: martoc/workflow-container-image/.github/workflows/github.yml@main
     with:
       platforms: linux/arm64,linux/amd64
-    secrets: inherit
